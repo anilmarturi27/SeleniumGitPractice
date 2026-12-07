@@ -23,4 +23,9 @@ public class Sample_Java {
 	public void test4() {
 		System.out.println("Testing_4");
 	}
+	
+	@Test
+	public void test5() {
+	    System.out.println("Document creation test");
+	}
 }
