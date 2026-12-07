@@ -33,4 +33,9 @@ public class Sample_Java {
 	public void test6() {
 	    System.out.println("Document editing test");
 	}
+	
+	@Test
+	public void test7() {
+	    System.out.println("Document SHARING test");
+	}
 }
